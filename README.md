@@ -262,5 +262,6 @@ Apache 2.0 - Use it anywhere, including commercial projects.
 ⭐ **Star this repo** • 🚀 **[Try Parlant now](https://parlant.io/)** • 💬 **[Join Discord](https://discord.gg/duxWqxKk6J)**
 
 _Built with ❤️ by the team at [Emcie](https://emcie.co)_
+small change
 
 </div>
